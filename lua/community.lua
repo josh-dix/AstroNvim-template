@@ -13,6 +13,9 @@
 
 return {
   "AstroNvim/astrocommunity",
+  -- AstroNvim v7 uses smart-splits v3, whose terminal backends are separate plugins.
+  { import = "astrocommunity.split-and-window.smart-splits-backend-tmux" },
+  { import = "astrocommunity.split-and-window.smart-splits-backend-kitty" },
   -- { import = "astrocommunity.pack.ansible" },
   -- { import = "astrocommunity.pack.cpp" },
   -- { import = "astrocommunity.pack.cs" }, -- has bug in V6
